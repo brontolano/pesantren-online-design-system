@@ -6,7 +6,7 @@
             <rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/>
             @break
         @case('building')
-            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M8 9h.01M12 9h.01M16 9h.01M8 12h.01M12 12h.01M16 12h.01"/>
+            <path d="M3 21h18M5 21V5h14v16M9 21v-5h6v5M8 9h.01M12 9h.01M16 9h.01M8 12h.01M12 12h.01M16 12h.01"/>
             @break
         @case('layers')
             <path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/>
@@ -16,6 +16,30 @@
             @break
         @case('users')
             <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+            @break
+        @case('user')
+            <circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>
+            @break
+        @case('bell')
+            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>
+            @break
+        @case('mosque')
+            <path d="M2 21h20M4 21V8m14 13V8M6 21v-9a6 6 0 0 1 12 0v9M9 21v-5a3 3 0 0 1 6 0v5"/><circle cx="4" cy="6.5" r="1"/><circle cx="18" cy="6.5" r="1"/>
+            @break
+        @case('mail')
+            <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>
+            @break
+        @case('lock')
+            <rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/>
+            @break
+        @case('shield-check')
+            <path d="M12 3 19 6v5c0 4.4-2.8 8.2-7 10-4.2-1.8-7-5.6-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/>
+            @break
+        @case('arrow-right')
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+            @break
+        @case('crown')
+            <path d="m3 8 5 4 4-7 4 7 5-4-2 12H5L3 8Z"/><path d="M5 22h14"/>
             @break
         @case('menu')
             <path d="M4 6h16M4 12h16M4 18h16"/>
@@ -29,6 +53,12 @@
         @case('search')
             <circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>
             @break
+        @case('receipt')
+            <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9 8h6M9 12h6M9 16h3"/>
+            @break
+        @case('heart')
+            <path d="M20.8 8.7c0 5.1-8.8 10.3-8.8 10.3S3.2 13.8 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"/>
+            @break
         @case('check-circle')
             <circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/>
             @break
@@ -39,3 +69,4 @@
             <circle cx="12" cy="12" r="8"/>
     @endswitch
 </svg>
+
