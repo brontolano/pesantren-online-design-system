@@ -30,6 +30,18 @@ Isi sidebar dan mobileNav secara terpisah agar ponsel dapat memakai navigasi ber
 
 Varian tombol: primary, secondary, quiet, danger. Ukuran: sm, md, lg. Nada badge/status: neutral, info, success, warning, danger. Aplikasi tetap bertanggung jawab atas validasi server, izin, dan penyimpanan.
 
+## Ikon, metrik, dan keadaan kosong
+
+~~~blade
+<x-pesantren-ui::icon name="mosque" size="lg" />
+<x-pesantren-ui::metric-card label="Pesantren aktif" :value="$activeCount" hint="Layanan berjalan" icon="mosque" />
+<x-pesantren-ui::empty-state title="Belum ada pesantren" description="Tambahkan pesantren untuk mulai mengelola layanan." icon="mosque">
+    <x-slot:action><a class="pu-button pu-button--primary" href="{{ route('organizations.create') }}">Tambah pesantren</a></x-slot:action>
+</x-pesantren-ui::empty-state>
+~~~
+
+Ikon adalah SVG dekoratif bagi pembaca layar; pasangan label dan teks tetap wajib menjelaskan tujuan. Pakai ikon masjid untuk konteks pesantren, dan ikon gedung beratap datar hanya untuk bangunan generik.
+
 ## Daftar data responsif
 
 data-table menerima dua representasi data yang sama: tabel desktop dan kartu berlabel ponsel.
@@ -61,3 +73,4 @@ data-table menerima dua representasi data yang sama: tabel desktop dan kartu ber
 ~~~
 
 Gunakan koleksi serta kebijakan otorisasi yang sama pada kedua slot. Sel tabel desktop membungkus kata/domain panjang. Pilih kolom yang penting untuk keputusan; pindahkan informasi sekunder ke detail atau disclosure yang dapat diakses dengan keyboard. Tabel tetap memiliki area gulir fokusable sebagai fallback untuk tabel yang betul-betul lebar. Pada lebar 768 px ke bawah, stylesheet menampilkan kartu dan menyembunyikan tabel dari tampilan/pohon aksesibilitas. Jangan duplikasi data berbeda antar-slot. Server tetap memeriksa izin pada endpoint.
+
