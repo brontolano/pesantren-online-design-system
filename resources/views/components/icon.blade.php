@@ -56,6 +56,9 @@
         @case('search')
             <circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>
             @break
+        @case('globe')
+            <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
+            @break
         @case('receipt')
             <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9 8h6M9 12h6M9 16h3"/>
             @break
@@ -72,4 +75,3 @@
             <circle cx="12" cy="12" r="8"/>
     @endswitch
 </svg>
-
