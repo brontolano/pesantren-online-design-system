@@ -73,4 +73,3 @@ data-table menerima dua representasi data yang sama: tabel desktop dan kartu ber
 ~~~
 
 Gunakan koleksi serta kebijakan otorisasi yang sama pada kedua slot. Sel tabel desktop membungkus kata/domain panjang. Pilih kolom yang penting untuk keputusan; pindahkan informasi sekunder ke detail atau disclosure yang dapat diakses dengan keyboard. Tabel tetap memiliki area gulir fokusable sebagai fallback untuk tabel yang betul-betul lebar. Pada lebar 768 px ke bawah, stylesheet menampilkan kartu dan menyembunyikan tabel dari tampilan/pohon aksesibilitas. Jangan duplikasi data berbeda antar-slot. Server tetap memeriksa izin pada endpoint.
-
