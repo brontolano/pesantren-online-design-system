@@ -38,4 +38,3 @@ Hindari menimpa selector global seperti button, table, input, atau body. Gunakan
 ## Ikonografi pesantren
 
 Gunakan ikon masjid berkubah dan bermenara untuk identitas pesantren. Bentuk menara memakai ujung bulat tanpa ornamen salib atau puncak yang dapat terbaca sebagai simbol agama lain. Ikon gedung generik memakai siluet kampus beratap datar. Ikon SVG bersifat dekoratif bagi pembaca layar; selalu sertai label teks yang menjelaskan tujuan navigasi atau tindakan.
-
