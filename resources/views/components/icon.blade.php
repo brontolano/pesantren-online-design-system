@@ -29,6 +29,9 @@
         @case('mail')
             <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>
             @break
+        @case('inbox')
+            <path d="M4 4h16l2 11h-6l-2 3h-4l-2-3H2L4 4Z"/><path d="M4 4 3 10h5l2 3h4l2-3h5l-1-6"/>
+            @break
         @case('lock')
             <rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/>
             @break
