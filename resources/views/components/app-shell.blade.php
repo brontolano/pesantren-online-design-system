@@ -35,7 +35,8 @@
                     <x-pesantren-ui::icon name="close" />
                 </button>
             </div>
-            <aside aria-label="Navigasi {{ $context }}">{{ $sidebar ?? '' }}</aside>
+            <aside aria-label="Navigasi {{ $context }}">{{ $mobileNav ?? $sidebar ?? '' }}</aside>
         </div>
     </div>
 </div>
+

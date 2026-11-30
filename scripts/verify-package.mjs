@@ -44,6 +44,7 @@ const components = [
   'resources/views/components/empty-state.blade.php',
 ];
 for (const file of components) assert.ok((await read(file)).length > 50, file + ' must be implemented');
+assert.match(await read('resources/views/components/app-shell.blade.php'), /\$mobileNav\s*\?\?\s*\$sidebar/, 'mobile navigation must support its documented slot and sidebar fallback');
 
 const css = await read('resources/css/pesantren-ui.css');
 assert.match(css, /--pu-primitive-forest-900:\s*#123c35/i);
@@ -79,3 +80,4 @@ for (const phrase of ['laravel 13', 'livewire 4', 'wcag', 'composer require', 'k
 }
 
 console.log('UI package verification passed');
+
