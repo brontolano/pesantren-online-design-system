@@ -15,7 +15,7 @@ app-shell menyediakan sidebar desktop, slot navigasi ponsel, bar atas, area utam
 </x-pesantren-ui::app-shell>
 ~~~
 
-Isi sidebar dan mobileNav secara terpisah agar ponsel dapat memakai navigasi berbeda. Pastikan setiap id unik. page-header menerima judul, deskripsi, dan slot actions.
+Isi sidebar dan mobileNav secara terpisah agar ponsel dapat memakai navigasi berbeda. Jika mobileNav tidak diisi, shell memakai sidebar sebagai cadangan. Pastikan setiap id unik karena kedua navigasi dirender bersamaan. page-header menerima judul, deskripsi, dan slot actions.
 
 ## Tombol, badge, kartu, formulir, status
 
@@ -73,3 +73,4 @@ data-table menerima dua representasi data yang sama: tabel desktop dan kartu ber
 ~~~
 
 Gunakan koleksi serta kebijakan otorisasi yang sama pada kedua slot. Sel tabel desktop membungkus kata/domain panjang. Pilih kolom yang penting untuk keputusan; pindahkan informasi sekunder ke detail atau disclosure yang dapat diakses dengan keyboard. Tabel tetap memiliki area gulir fokusable sebagai fallback untuk tabel yang betul-betul lebar. Pada lebar 768 px ke bawah, stylesheet menampilkan kartu dan menyembunyikan tabel dari tampilan/pohon aksesibilitas. Jangan duplikasi data berbeda antar-slot. Server tetap memeriksa izin pada endpoint.
+
